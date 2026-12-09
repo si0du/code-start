@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Справочник абитуриента по специальности 09.02.11. Поступление.">
+  <title>Поступление — КОД.СТАРТ</title>
+  <link rel="icon" href="assets/favicon.svg?v=animations-2" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/style.css?v=animations-2">
+  <script defer src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script defer src="assets/main.js"></script>
+  <noscript><style>.site-header .navbar-collapse{display:block}.site-header .navbar-toggler{display:none}</style></noscript>
+</head>
+<body>
+<a class="skip-link" href="#main">К содержанию</a>
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg container site-container" aria-label="Основное меню">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>КОД<span class="brand-accent">.</span>СТАРТ<small>Абитуриентам СПО</small></span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-menu" aria-controls="site-menu" aria-expanded="false" aria-label="Открыть меню"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="site-menu">
+      <ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li><li class="nav-item"><a class="nav-link" href="program.html">Специальность</a></li><li class="nav-item"><a class="nav-link active" href="admission.html" aria-current="page">Поступление</a></li><li class="nav-item"><a class="nav-link" href="faq.html">Вопросы</a></li><li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li></ul>
+    </div>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="subhero"><div class="container site-container"><p class="eyebrow">ПРИЁМ</p><h1>Как поступить</h1><p>Проверь условия набора, подготовь комплект документов и подай заявление по официальному каналу.</p></div></section>
+<section class="content-section"><div class="container site-container">
+  <div class="section-head"><p class="eyebrow">ПОРЯДОК ДЕЙСТВИЙ</p><h2>От выбора программы до заявления</h2></div>
+  <ol class="steps"><li><span class="step-number">1</span><div><h3>Проверь набор</h3><p>Найди код 09.02.11 в плане приёма колледжа. Уточни, на базе какого класса ведётся набор.</p></div></li><li><span class="step-number">2</span><div><h3>Уточни условия</h3><p>Проверь места, сроки, способы подачи и требования к документам в правилах выбранного колледжа.</p></div></li><li><span class="step-number">3</span><div><h3>Подай документы</h3><p>Передай комплект через официальный канал и уточни, как следить за статусом заявления.</p></div></li></ol>
+  <div class="actions"><a class="action action-ink" href="https://chpk.rchuv.ru/action/abiturientu">Правила и план приёма ЧПК</a></div>
+</div></section>
+<section class="content-section tinted" id="documents"><div class="container site-container">
+  <div class="section-head"><p class="eyebrow">ДОКУМЕНТЫ</p><h2>Чек-лист абитуриента</h2><p>Ориентир для подготовки по опубликованному перечню ЧПК. Перед подачей сверься с правилами приёма.</p></div>
+  <div class="checklist">
+    <div class="check-head"><p id="check-status" class="mb-0" aria-live="polite">Готово: 0 из 5</p><button id="check-reset" class="reset-button" type="button" disabled>Сбросить отметки</button></div>
+    <progress id="check-progress" max="5" value="0" aria-label="Готовность документов">0 из 5</progress>
+    <label class="check-row" for="passport"><input type="checkbox" class="form-check-input" id="passport" data-check><span><strong>Паспорт</strong><small>Оригинал и копия по перечню колледжа.</small></span></label>
+    <label class="check-row" for="certificate"><input type="checkbox" class="form-check-input" id="certificate" data-check><span><strong>Аттестат с приложением</strong><small>Проверь, что готовы документ об образовании и приложение с оценками.</small></span></label>
+    <label class="check-row" for="photo"><input type="checkbox" class="form-check-input" id="photo" data-check><span><strong>Четыре фотографии 3 × 4 см</strong><small>Подготовь фотографии, если они нужны для выбранного способа подачи.</small></span></label>
+    <label class="check-row" for="snils"><input type="checkbox" class="form-check-input" id="snils" data-check><span><strong>СНИЛС</strong><small>Уточни, нужна ли копия или достаточно номера.</small></span></label>
+    <label class="check-row" for="rules"><input type="checkbox" class="form-check-input" id="rules" data-check><span><strong>Условия приёма сверены</strong><small>Проверь сроки, формат подачи и дополнительные документы для твоего случая.</small></span></label>
+    <p class="check-note" id="storage-note">Отметки относятся только к этому списку. Документы и персональные данные здесь не вводятся.</p>
+  </div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="container site-container footer-layout">
+  <div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>КОД<span class="brand-accent">.</span>СТАРТ</span></a><p>Учебный проект о специальности 09.02.11.</p></div>
+  <div class="footer-links"><a href="https://publication.pravo.gov.ru/document/0001202504180005">ФГОС СПО 09.02.11</a><a href="https://chpk.rchuv.ru/action/abiturientu">Официальный раздел ЧПК</a></div>
+</div></footer>
+</body>
+</html>
